@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
   <title>Dnyaneshwar Samdade – Portfolio</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -32,7 +32,21 @@
         <span class="theme-icon">☀️</span>
       </button>
       <a href="https://mail.google.com/mail/?view=cm&to=samdadednyaneshwar27@gmail.com&su=Hiring%20Inquiry%20-%20Dnyaneshwar%20Samdade&body=Hi%20Dnyaneshwar%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity%20with%20you.%0A%0ARegards%2C" target="_blank" class="resume-btn">Hire Me</a>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobile-overlay" onclick="toggleMenu()"></div>
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#education" onclick="toggleMenu()">Education</a>
+    <a href="#experience" onclick="toggleMenu()">Experience</a>
+    <a href="#certifications" onclick="toggleMenu()">Certifications</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
   </nav>
 
   <!-- ══ HERO ══ -->

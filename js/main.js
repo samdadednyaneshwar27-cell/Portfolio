@@ -20,9 +20,20 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 // ── NAV SHRINK ON SCROLL ──
 window.addEventListener('scroll', () => {
+  const isMobile = window.innerWidth <= 768;
   document.querySelector('nav').style.padding =
-    window.scrollY > 50 ? '12px 60px' : '18px 60px';
+    window.scrollY > 50 ? (isMobile ? '10px 20px' : '12px 60px') : (isMobile ? '14px 20px' : '18px 60px');
 });
+
+// ── MOBILE MENU ──
+function toggleMenu() {
+  const menu = document.getElementById('mobile-menu');
+  const overlay = document.getElementById('mobile-overlay');
+  const btn = document.getElementById('hamburger');
+  menu.classList.toggle('open');
+  overlay.classList.toggle('open');
+  btn.classList.toggle('open');
+}
 
 // ── DARK / LIGHT TOGGLE ──
 function toggleTheme() {
